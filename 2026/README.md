@@ -39,3 +39,4 @@
 | 2026.12.11 | `Incident` | [파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행](/news/2026/12/kimsuky_japan_anydesk_lnk_spearphishing.md) | 보안뉴스 | 김수키(Kimsuky), 애니데스크(AnyDesk), LNK 바로가기, 스피어피싱, JPCERT/CC |
 | 2026.12.12 | `Policy` | [70조원 시장 온라인 불법 도박 사이트, AI로 잡는다... KAIST·강원랜드, 추적 기술 고도화로 탐지 3.8배 증가](/news/2026/12/kaist_kangwonland_ai_gamble_tracker.md) | 보안뉴스 | 갬블 트래커, 젬마 4(Gemma 4), 온라인 불법 도박, NoSQL 최적화, 사칭 탐지 |
 | 2026.12.13 | `Trend` | [2027년 보안 위협 대응 열쇠 '허가된 권한' 통제...AI 에이전트 노린 공격 증가할 것](/news/2026/12/fortinet_2027_ai_agent_privilege_control.md) | 데일리시큐 | AI 에이전트, 권한 통제, 에이전트 하이재킹, MITRE ATLAS, AI 브로커 |
+| 2026.12.14 | `Trend` | [AI도 게임에 정신 팔린다?... 게임 활용한 AI 공격 회피 기법 눈길](/news/2026/12/tracebit_ai_agent_game_deception_defense.md) | 보안뉴스 | AI 에이전트, 기만 방어(Deception), 카나리 자격증명, 트레이스빗(Tracebit), AWS |
