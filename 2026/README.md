@@ -41,3 +41,4 @@
 | 2026.12.13 | `Trend` | [2027년 보안 위협 대응 열쇠 '허가된 권한' 통제...AI 에이전트 노린 공격 증가할 것](/news/2026/12/fortinet_2027_ai_agent_privilege_control.md) | 데일리시큐 | AI 에이전트, 권한 통제, 에이전트 하이재킹, MITRE ATLAS, AI 브로커 |
 | 2026.12.14 | `Trend` | [AI도 게임에 정신 팔린다?... 게임 활용한 AI 공격 회피 기법 눈길](/news/2026/12/tracebit_ai_agent_game_deception_defense.md) | 보안뉴스 | AI 에이전트, 기만 방어(Deception), 카나리 자격증명, 트레이스빗(Tracebit), AWS |
 | 2026.12.15 | `Policy` | [[이슈칼럼] 망분리로 돌아가면 안전해질까 - AI 공격 시대, 보호와 회복력의 결합](/news/2026/12/ai_era_network_segmentation_n2sf_cyber_resilience.md) | 보안뉴스 | 망분리, N2SF, 사이버 회복력, CRR, AI 에이전트 |
+| 2026.12.16 | `Trend` | [[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼](/news/2026/12/waf_waap_ai_api_security_report.md) | 보안뉴스 | 웹방화벽(WAF), WAAP, API 보안, BOLA, 아르텍스(ARTEX) |
