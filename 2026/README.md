@@ -43,3 +43,4 @@
 | 2026.12.15 | `Policy` | [[이슈칼럼] 망분리로 돌아가면 안전해질까 - AI 공격 시대, 보호와 회복력의 결합](/news/2026/12/ai_era_network_segmentation_n2sf_cyber_resilience.md) | 보안뉴스 | 망분리, N2SF, 사이버 회복력, CRR, AI 에이전트 |
 | 2026.12.16 | `Trend` | [[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼](/news/2026/12/waf_waap_ai_api_security_report.md) | 보안뉴스 | 웹방화벽(WAF), WAAP, API 보안, BOLA, 아르텍스(ARTEX) |
 | 2026.12.17 | `Incident` | [MS 365 노린 피싱 도구 '호스타일 하버' 발견... 비밀번호 바꿔도 재접속 우려](/news/2026/12/ms365_hostile_harbor_phishing.md) | 보안뉴스 | MS 365, 호스타일 하버(Hostile Harbor), 피싱, NO_DEVICE, 패스키 |
+| 2026.12.18 | `Trend` | [SK쉴더스, "올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들"](/news/2026/12/sk_shieldus_2026_cyber_incident_report.md) | 데일리시큐 | SK쉴더스, Top-CERT, 공급망 침해, 웹취약점, API 접근 통제 |
