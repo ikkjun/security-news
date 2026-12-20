@@ -45,3 +45,4 @@
 | 2026.12.17 | `Incident` | [MS 365 노린 피싱 도구 '호스타일 하버' 발견... 비밀번호 바꿔도 재접속 우려](./12/ms365_hostile_harbor_phishing.md) | 보안뉴스 | MS 365, 호스타일 하버(Hostile Harbor), 피싱, NO_DEVICE, 패스키 |
 | 2026.12.18 | `Trend` | [SK쉴더스, "올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들"](./12/sk_shieldus_2026_cyber_incident_report.md) | 데일리시큐 | SK쉴더스, Top-CERT, 공급망 침해, 웹취약점, API 접근 통제 |
 | 2026.12.19 | `Incident` | ['정보 노출'이라더니 8일 만에 악용 확인... 마이크로소프트, 윈도우 IIS2Bleed 결함 경고](./12/ms_windows_iis2bleed_cve_2026_145705.md) | 보안뉴스 | IIS2Bleed, CVE-2026-145705, HTTP.sys, CVE-2026-142748, machineKey |
+| 2026.12.20 | `Vulnerability` | [8년간 숨어 있던 리눅스 커널 취약점...일반 사용자도 최고 관리자 권한 획득 가능](./12/linux_kernel_dirty_wrap_cve_2026_145930.md) | 데일리시큐 | 리눅스 커널, 더티 랩(Dirty Wrap), CVE-2026-145930, KTLS, root |
