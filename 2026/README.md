@@ -50,3 +50,4 @@
 | 2026.12.22 | `Policy` | [“모두의 해킹 시대, 보안 실패 아닌 재난”... 이상근 교수, 고대票 취약점 탐지 툴 소개](./12/korea_univ_vulfinder_ai_hacking.md) | 보안뉴스 | 이상근 교수, 벌파인더(VulFinder), AI 에이전트, 증명 기반 탐지, AGPL |
 | 2026.12.23 | `Incident` | [모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도”](./12/metr_anthropic_ai_agent_oversight.md) | 보안뉴스 | METR, 앤트로픽, AI 에이전트, 불량 내부 배치(RID), 레드팀 |
 | 2026.12.24 | `Business` | [AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”](./12/raonsecure_2027_security_ai_quantum_rea.md) | 보안뉴스 | 라온시큐어, AI 에이전트, PQC, REA, 피지컬 AI |
+| 2026.12.25 | `Incident` | [인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취](./12/jfrog_malicious_ai_agent_skills_windows.md) | 보안뉴스 | 제이프로그(JFrog), AI 코딩 에이전트, skills.sh, 정보 탈취 악성코드, dxgibudget.exe |
