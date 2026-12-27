@@ -52,3 +52,4 @@
 | 2026.12.24 | `Business` | [AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”](./12/raonsecure_2027_security_ai_quantum_rea.md) | 보안뉴스 | 라온시큐어, AI 에이전트, PQC, REA, 피지컬 AI |
 | 2026.12.25 | `Incident` | [인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취](./12/jfrog_malicious_ai_agent_skills_windows.md) | 보안뉴스 | 제이프로그(JFrog), AI 코딩 에이전트, skills.sh, 정보 탈취 악성코드, dxgibudget.exe |
 | 2026.12.26 | `Incident` | [北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다](./12/nk_hackers_ai_facestealer_crypto.md) | 보안뉴스 | 북한 연계 해커, 사회공학 공격, 생성형 AI, 페이스스틸러, 가상화폐 |
+| 2026.12.27 | `Trend` | [SANS 전문가가 전망한 2027년 사이버보안 7대 변화...“AI 해킹 속도에 맞춰 방어체계 재설계해야"](./12/sans_2027_cybersecurity_7_trends.md) | 데일리시큐 | SANS, 벌너롭스(VulnOps), CVSS, 공격 경로, AI 에이전트 군집 공격 |
