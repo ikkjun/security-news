@@ -54,3 +54,4 @@
 | 2026.12.26 | `Incident` | [北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다](./12/nk_hackers_ai_facestealer_crypto.md) | 보안뉴스 | 북한 연계 해커, 사회공학 공격, 생성형 AI, 페이스스틸러, 가상화폐 |
 | 2026.12.27 | `Trend` | [SANS 전문가가 전망한 2027년 사이버보안 7대 변화...“AI 해킹 속도에 맞춰 방어체계 재설계해야"](./12/sans_2027_cybersecurity_7_trends.md) | 데일리시큐 | SANS, 벌너롭스(VulnOps), CVSS, AI 에이전트 군집 공격 |
 | 2026.12.28 | `Incident` | [누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석...AI 에이전트 통한 정보탈취 시도 확인](./12/nurilab_malicious_ai_skill_trpc.md) | 데일리시큐 | 누리랩, 악성 AI 스킬, trpc-migration-guide, 모델 컨텍스트 프로토콜(MCP) |
+| 2026.12.29 | `Policy` | [AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급](./12/kr_security_patch_deadline_policy.md) | 전자신문 | AI 해킹, 보안 패치 기한, ISMS-P, 공급망 보안 평가제도(SCS), 사이버 에센셜 |
