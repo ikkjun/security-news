@@ -55,3 +55,4 @@
 | 2026.12.27 | `Trend` | [SANS 전문가가 전망한 2027년 사이버보안 7대 변화...“AI 해킹 속도에 맞춰 방어체계 재설계해야"](./12/sans_2027_cybersecurity_7_trends.md) | 데일리시큐 | SANS, 벌너롭스(VulnOps), CVSS, AI 에이전트 군집 공격 |
 | 2026.12.28 | `Incident` | [누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석...AI 에이전트 통한 정보탈취 시도 확인](./12/nurilab_malicious_ai_skill_trpc.md) | 데일리시큐 | 누리랩, 악성 AI 스킬, trpc-migration-guide, 모델 컨텍스트 프로토콜(MCP) |
 | 2026.12.29 | `Policy` | [AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급](./12/kr_security_patch_deadline_policy.md) | 전자신문 | AI 해킹, 보안 패치 기한, ISMS-P, 공급망 보안 평가제도(SCS), 사이버 에센셜 |
+| 2026.12.30 | `Incident` | [\[단독\] 월 2만원 쓰던 구글 클라우드 이용자에 하루 2천만원 이상 청구...구글 “API 키 관리 책임은 고객에게”, 이상 사용 차단·피해 구제 체계 개선 시급](./12/gcp_gemini_api_key_billing_incident.md) | 데일리시큐 | 구글 클라우드, 제미나이 API 키, 예산 알림, 과금 상한제, 차지백(Chargeback) |
